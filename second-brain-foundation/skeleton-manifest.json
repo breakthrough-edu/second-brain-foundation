@@ -1,0 +1,313 @@
+{
+  "content_placeholders": {
+    "02_Command-Base/Home.md": [
+      "{{BUSINESS}}",
+      "{{DATE}}"
+    ],
+    "02_Command-Base/Resources/_Resources-Guide.md": [
+      "{{DATE}}"
+    ],
+    "03_Personal-Wing/Family/_Family-Guide.md": [
+      "{{DATE}}"
+    ],
+    "03_Personal-Wing/Finance-Personal/_Finance-Personal-Guide.md": [
+      "{{DATE}}"
+    ],
+    "03_Personal-Wing/Health/_Health-Guide.md": [
+      "{{DATE}}"
+    ],
+    "03_Personal-Wing/People/_People-Guide.md": [
+      "{{DATE}}"
+    ],
+    "03_Personal-Wing/Personal-Projects/_Personal-Projects-Guide.md": [
+      "{{DATE}}"
+    ],
+    "03_Personal-Wing/Property/_Property-Guide.md": [
+      "{{DATE}}"
+    ],
+    "03_Personal-Wing/Vehicles/_Vehicles-Guide.md": [
+      "{{DATE}}"
+    ],
+    "03_Personal-Wing/_Personal-Wing-Guide.md": [
+      "{{DATE}}"
+    ],
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/Clients/_Clients-Guide.md": [
+      "{{DATE}}"
+    ],
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/Company-Docs/_Company-Docs-Guide.md": [
+      "{{DATE}}"
+    ],
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/Employees/_Employees-Guide.md": [
+      "{{DATE}}"
+    ],
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/IT-Systems/_IT-Systems-Guide.md": [
+      "{{DATE}}"
+    ],
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/Marketing-Assets/_Marketing-Assets-Guide.md": [
+      "{{DATE}}"
+    ],
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/Vendors/_Vendors-Guide.md": [
+      "{{DATE}}"
+    ],
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/{{BUSINESS}}-Brand-Assets/Brand-Strategy/Brand-DNA.md": [
+      "{{BUSINESS}}"
+    ],
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/{{BUSINESS}}-Brand-Assets/Brand-Strategy/Brand-Personality.md": [
+      "{{BUSINESS}}"
+    ],
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/{{BUSINESS}}-Brand-Assets/Brand-Strategy/Brand-Positioning.md": [
+      "{{BUSINESS}}"
+    ],
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/{{BUSINESS}}-Brand-Assets/Brand-Strategy/Brand-Proposition.md": [
+      "{{BUSINESS}}"
+    ],
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/{{BUSINESS}}-Brand-Assets/Brand-Strategy/Brand-Relationship.md": [
+      "{{BUSINESS}}"
+    ],
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/{{BUSINESS}}-Brand-Assets/Brand-Strategy/Brand-Sensory-Cues.md": [
+      "{{BUSINESS}}"
+    ],
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/{{BUSINESS}}-Brand-Assets/Brand-Strategy/Brand-Style.md": [
+      "{{BUSINESS}}"
+    ],
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/{{BUSINESS}}-Brand-Assets/Brand-Strategy/_Brand-Strategy-Guide.md": [
+      "{{DATE}}"
+    ],
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/{{BUSINESS}}-Brand-Assets/Products-Services/_Products-Services-Guide.md": [
+      "{{DATE}}"
+    ],
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/{{BUSINESS}}-Brand-Assets/Target-Audience/Customer-Journey-Mapping.md": [
+      "{{BUSINESS}}"
+    ],
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/{{BUSINESS}}-Brand-Assets/Target-Audience/_Target-Audience-Guide.md": [
+      "{{DATE}}"
+    ],
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/{{BUSINESS}}-Brand-Assets/_{{BUSINESS}}-Brand-Assets-Guide.md": [
+      "{{BUSINESS}}",
+      "{{DATE}}"
+    ],
+    "04_{{BUSINESS}}-Business-Wing/02_Work/Build/_Build-Guide.md": [
+      "{{DATE}}"
+    ],
+    "04_{{BUSINESS}}-Business-Wing/02_Work/Deliver/_Deliver-Guide.md": [
+      "{{DATE}}"
+    ],
+    "04_{{BUSINESS}}-Business-Wing/02_Work/Grow/_Grow-Guide.md": [
+      "{{DATE}}"
+    ],
+    "04_{{BUSINESS}}-Business-Wing/02_Work/Run/_Run-Guide.md": [
+      "{{DATE}}"
+    ],
+    "04_{{BUSINESS}}-Business-Wing/03_SOP/_SOP-Menu.md": [
+      "{{DATE}}"
+    ],
+    "04_{{BUSINESS}}-Business-Wing/Business-Profile.md": [
+      "{{BUSINESS_NAME}}",
+      "{{DATE}}"
+    ],
+    "04_{{BUSINESS}}-Business-Wing/_{{BUSINESS}}-Guide.md": [
+      "{{BUSINESS}}",
+      "{{DATE}}"
+    ],
+    "99_Meta/bootstrap-progress.md": [
+      "{{BUSINESS_NAME}}",
+      "{{BUSINESS_TAG}}",
+      "{{DATE}}",
+      "{{VAULT_PATH}}"
+    ],
+    "99_Meta/filing-log.md": [
+      "{{DATE}}"
+    ],
+    "99_Meta/maintenance-state.md": [
+      "{{DATE}}"
+    ],
+    "99_Meta/memory.md": [
+      "{{DATE}}"
+    ],
+    "99_Meta/profile.md": [
+      "{{DATE}}",
+      "{{YOUR_NAME}}"
+    ],
+    "99_Meta/structure-doctrine.md": [
+      "{{BUSINESS_TAG}}",
+      "{{BUSINESS}}",
+      "{{DATE}}"
+    ],
+    "99_Meta/tagging-vocabulary.md": [
+      "{{BUSINESS_NAME}}",
+      "{{BUSINESS_TAG}}",
+      "{{DATE}}"
+    ],
+    "CLAUDE.md": [
+      "{{BUSINESS_NAME}}",
+      "{{BUSINESS}}",
+      "{{DATE}}",
+      "{{YOUR_NAME}}"
+    ]
+  },
+  "content_rule": "replace placeholders only in the files listed in content_placeholders; 99_Meta/Templates/ is deliberately absent: {{DATE}} stays literal there (scaffold-spec scope exception)",
+  "counts": {
+    "directories": 46,
+    "files": 73
+  },
+  "directories": [
+    "00_Inbox",
+    "01_Daily",
+    "02_Command-Base",
+    "02_Command-Base/Decisions",
+    "02_Command-Base/Resources",
+    "02_Command-Base/Resources/Books",
+    "02_Command-Base/Resources/Clippings",
+    "02_Command-Base/Resources/Courses",
+    "02_Command-Base/Resources/Prompts",
+    "02_Command-Base/Resources/Research",
+    "02_Command-Base/Resources/Tools",
+    "02_Command-Base/Reviews",
+    "03_Personal-Wing",
+    "03_Personal-Wing/Family",
+    "03_Personal-Wing/Finance-Personal",
+    "03_Personal-Wing/Health",
+    "03_Personal-Wing/People",
+    "03_Personal-Wing/Personal-Projects",
+    "03_Personal-Wing/Property",
+    "03_Personal-Wing/Vehicles",
+    "04_{{BUSINESS}}-Business-Wing",
+    "04_{{BUSINESS}}-Business-Wing/01_Assets",
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/Clients",
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/Company-Docs",
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/Employees",
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/IT-Systems",
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/Marketing-Assets",
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/Vendors",
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/{{BUSINESS}}-Brand-Assets",
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/{{BUSINESS}}-Brand-Assets/Brand-Strategy",
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/{{BUSINESS}}-Brand-Assets/Products-Services",
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/{{BUSINESS}}-Brand-Assets/Target-Audience",
+    "04_{{BUSINESS}}-Business-Wing/02_Work",
+    "04_{{BUSINESS}}-Business-Wing/02_Work/Build",
+    "04_{{BUSINESS}}-Business-Wing/02_Work/Deliver",
+    "04_{{BUSINESS}}-Business-Wing/02_Work/Grow",
+    "04_{{BUSINESS}}-Business-Wing/02_Work/Run",
+    "04_{{BUSINESS}}-Business-Wing/03_SOP",
+    "04_{{BUSINESS}}-Business-Wing/04_Methodology",
+    "04_{{BUSINESS}}-Business-Wing/04_Methodology/Lessons",
+    "04_{{BUSINESS}}-Business-Wing/04_Methodology/Playbooks",
+    "98_Archive",
+    "99_Meta",
+    "99_Meta/Hypotheses",
+    "99_Meta/Skills",
+    "99_Meta/Templates"
+  ],
+  "empty_directories": [
+    "00_Inbox",
+    "01_Daily",
+    "02_Command-Base/Decisions",
+    "02_Command-Base/Resources/Books",
+    "02_Command-Base/Resources/Clippings",
+    "02_Command-Base/Resources/Courses",
+    "02_Command-Base/Resources/Prompts",
+    "02_Command-Base/Resources/Research",
+    "02_Command-Base/Resources/Tools",
+    "02_Command-Base/Reviews",
+    "04_{{BUSINESS}}-Business-Wing/04_Methodology",
+    "04_{{BUSINESS}}-Business-Wing/04_Methodology/Lessons",
+    "04_{{BUSINESS}}-Business-Wing/04_Methodology/Playbooks",
+    "98_Archive",
+    "99_Meta/Hypotheses",
+    "99_Meta/Skills"
+  ],
+  "files_sha256": {
+    "02_Command-Base/Home.md": "b1eca5b7976ff99f0834bc878a7b353d9ec15bc13b168c65b4ffb7465b9db4e9",
+    "02_Command-Base/Resources/_Resources-Guide.md": "8665ca3aa106fe72ce5066c01d67f5fd9fdc584a3caa96861848edfefdc49067",
+    "03_Personal-Wing/Family/_Family-Guide.md": "f2342e90847436df8877b97879cec04269d141f7196032a12dff08d5f638894b",
+    "03_Personal-Wing/Finance-Personal/_Finance-Personal-Guide.md": "4c6b787a54c2f8d76e20ff864c6a96f70873586fd0efd1619886bcf4981cf25e",
+    "03_Personal-Wing/Health/_Health-Guide.md": "d4b5c2bcbceea44bf87dbb8fd23da4dd4a617db614a0a7a44acdbdeb15e49a97",
+    "03_Personal-Wing/People/_People-Guide.md": "21f1f53bd52c7297b5ea63589a50f5adc505638c9adae0134cc067666ebf91f3",
+    "03_Personal-Wing/Personal-Projects/_Personal-Projects-Guide.md": "0f9e538862d04c1feb446f42f54205547f2114c3f9562f8a290d1cdf5fb99311",
+    "03_Personal-Wing/Property/_Property-Guide.md": "71d69ef47ef598f8b0ec373199eaa168a30c91afb9709c59f570c32d08ac7964",
+    "03_Personal-Wing/Vehicles/_Vehicles-Guide.md": "526fe25bb493f629a964c04af10133f97a0c855dbd9a705a20b16b8c5cb7d0b6",
+    "03_Personal-Wing/_Personal-Wing-Guide.md": "39c24eb8bb2660cd171f974ee8c05c36d4dcf2167c92871ac93f478c0f155cb8",
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/Clients/_Clients-Guide.md": "b2e58128e91427cd16dca624a75de645031907211f726e2e0698b82594b5f7ae",
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/Company-Docs/_Company-Docs-Guide.md": "5b8926d68d81775772a76aca59682d4056472aa6893568aba10b298e13d26f1d",
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/Employees/_Employees-Guide.md": "baf9184a780cb5ab8b0988bed5962766094d08dc413300eab180a22b587d22aa",
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/IT-Systems/_IT-Systems-Guide.md": "dac6dc1f32ffde25975b56f5ef361c86ce57b1c5788574ce2dcf168a3d7acc5e",
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/Marketing-Assets/_Marketing-Assets-Guide.md": "fdea2e6dce99eb43c5fd525f63b362ee89bfec8ab15767b81b3e47052dab5b2f",
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/Vendors/_Vendors-Guide.md": "d36e1cbd93069ce810072cef68481cbc4fbcaa36aa6079cfec3b565eef77add2",
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/{{BUSINESS}}-Brand-Assets/Brand-Strategy/Brand-DNA.md": "d75d0f3c80f7eba41d3148ccd4340339c800d778a805177447b72922ae70b026",
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/{{BUSINESS}}-Brand-Assets/Brand-Strategy/Brand-Personality.md": "c48b7d6c92ef6dcd07f5d7395f2bc3b2c70d03bca567da1e2c769c5131f2ba9c",
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/{{BUSINESS}}-Brand-Assets/Brand-Strategy/Brand-Positioning.md": "10a714b4b3df110f911e59923bdac2b936de812dd5f80ff4416e6e0519638e64",
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/{{BUSINESS}}-Brand-Assets/Brand-Strategy/Brand-Proposition.md": "43b63bac9e70c215bf924e556135c5a672c09257505139339c048f3e3e6f0f49",
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/{{BUSINESS}}-Brand-Assets/Brand-Strategy/Brand-Relationship.md": "969c979d1040f6a9f12dbc748ce7aac24c5ca543def5f96ac56b854198273455",
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/{{BUSINESS}}-Brand-Assets/Brand-Strategy/Brand-Sensory-Cues.md": "610d3c72578c6b2ee3017ac6126287df98260acef8db079eab879d091f2a6167",
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/{{BUSINESS}}-Brand-Assets/Brand-Strategy/Brand-Style.md": "930e4c27e94871ac744e2f4fb62d27f1e8bc02c6ff8f57e0dcfbef09361a2e3e",
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/{{BUSINESS}}-Brand-Assets/Brand-Strategy/_Brand-Strategy-Guide.md": "7e67cf085e8c6f828fa1a0972b7d8a92bd8253ecccaffad50acf4c5ccb8a497a",
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/{{BUSINESS}}-Brand-Assets/Products-Services/_Products-Services-Guide.md": "25ff567799cba433e82e2baf8aafbc5ae4d15ff0d562b933963819c7fae00b0f",
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/{{BUSINESS}}-Brand-Assets/Target-Audience/Customer-Journey-Mapping.md": "c16cb896123bcc18c395e966a2db5eb0a23f0df33436fa512b1531760487a28a",
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/{{BUSINESS}}-Brand-Assets/Target-Audience/_Target-Audience-Guide.md": "7a5a17b4d44dc2b61aeaad6c36bb28a26975446e9fa507175f6ed4080e53ff50",
+    "04_{{BUSINESS}}-Business-Wing/01_Assets/{{BUSINESS}}-Brand-Assets/_{{BUSINESS}}-Brand-Assets-Guide.md": "fac1d27f2653ba1e10cac22e23a82bb7149533e8a2d8ff53390559e90b7b1847",
+    "04_{{BUSINESS}}-Business-Wing/02_Work/Build/_Build-Guide.md": "374b3afd71b747f7b45dfa576fc3bdf918003247a41ac02ab423ac10f0de480e",
+    "04_{{BUSINESS}}-Business-Wing/02_Work/Deliver/_Deliver-Guide.md": "d2f81ec28a0c6b8cf84cbf23592357d8c0d4e82eb2213757d46918b7dcd2d8c3",
+    "04_{{BUSINESS}}-Business-Wing/02_Work/Grow/_Grow-Guide.md": "6f994c3e21fc7cef3578be92c87b4e0023b3a1f85fa4cd394743079126d23126",
+    "04_{{BUSINESS}}-Business-Wing/02_Work/Run/_Run-Guide.md": "ad48f29fdac4a4add8df9ac96630c2ec3a425041504812a1a92e8e3907f4441d",
+    "04_{{BUSINESS}}-Business-Wing/03_SOP/_SOP-Menu.md": "97e06341bb6642930d5fd39297a401980a203b47716c8ed32e23774498e7f397",
+    "04_{{BUSINESS}}-Business-Wing/Business-Profile.md": "a49860814f0b51cc14d416bc78700e7671fa2836ee8a46b9adb130d9dfc5a1b8",
+    "04_{{BUSINESS}}-Business-Wing/_{{BUSINESS}}-Guide.md": "577eac84d8aa4ebc60a322a7184ca9391b6cd1fad371d2422496d33c459904a3",
+    "99_Meta/Templates/Brand-Pillar.md": "ad7e29b9952197aad43642b9d7ff043fe12e12605ca5090f3d536c180855060d",
+    "99_Meta/Templates/Brand-Research.md": "72ea8fd79194080039e65fac21abd4654b06276a81f02b373ea08dcde1a6219d",
+    "99_Meta/Templates/Brief.md": "f1683c7ea507a93d9d1a71e9a198e924026fbaeca21eea61a885cd5f3179e3f0",
+    "99_Meta/Templates/Client.md": "a12b7cd0c6bfefc0d6774dcde6b650afcd80f8b08b3c8cb514190a46a533d238",
+    "99_Meta/Templates/Company-Doc.md": "9fd3a6cb016f5e5a67f0ab1895c9ca7b0404cb9a5b4562ba709b6526c962793b",
+    "99_Meta/Templates/Daily.md": "b63e7fba6d4ceae43da0420183ffd5cdf66a4af150f4f02d3341a2214613be7d",
+    "99_Meta/Templates/Decision.md": "d286536fec30763ed3d957f8383c85c072761578041430886c71dfac08f62093",
+    "99_Meta/Templates/Employee.md": "e67c8ed18efef8dd3847c5e74b2ee37259f28b7b66676486c861f5a1b613dc92",
+    "99_Meta/Templates/Equipment.md": "fd0713b58528e76fade32e97c287d44ac9f5a719cb8d6eca3f4c55a1ac262dd1",
+    "99_Meta/Templates/Guide.md": "60ce8c64585293e67f2bfa6c315e5eadae03dea93a76b4741b7d39e8cc181804",
+    "99_Meta/Templates/Hypothesis.md": "087e0cc6c8abe8840d3a0cc9a5221db75aba66941a81ff85c49a39a86f6e82f6",
+    "99_Meta/Templates/IT-System.md": "66a75c2f9a1061cc43bd7b31137cef9ba7fa567770d93a7645b218742013650a",
+    "99_Meta/Templates/Lesson.md": "2b58284f6162c0e675b02f185bc6d7bdcb99f25382762b56ab9ef26786512a91",
+    "99_Meta/Templates/Marketing-Asset.md": "0a5c4d1f2974a60e8bf672d844c794a884ce43ca66172c10c501183be31580ec",
+    "99_Meta/Templates/Method.md": "e0def4c0fbcbe9b12f271b289395ebb85ab5b285b6e79364d8437defec9a98c0",
+    "99_Meta/Templates/Monthly-Theme.md": "ea02f3b8624fdaf427b1f5cd54aba771bbc4159265b61f477e6ae10f7ed86dee",
+    "99_Meta/Templates/Outlet.md": "9ac5ea1c814e5740083cb20dcc14b2b1929cec3ed4774ac031fdd46b7b51264d",
+    "99_Meta/Templates/Playbook-Guide.md": "7a664d8c1bb52d256972451e14cf2ab45bf230661b3412b5d855e4a4a314122d",
+    "99_Meta/Templates/Playbook.md": "e29e72f30258b80d744dd73ee8b1a28cbc1e23f9eb0d3321b0ba44dd17914ffd",
+    "99_Meta/Templates/Policy.md": "2a8f216a23f05ceefa2dde8d861f7f763477d94f131cfb50fc08bd00ddf5a223",
+    "99_Meta/Templates/Product-Service.md": "ac6d6bb2a8651b199d519f60891576c73475e8434f227b40fa04d60cbd296d73",
+    "99_Meta/Templates/Property.md": "ef9dbbd9c13976a22dbadcd234062b2545139a549930bc99fc84c2d579015f17",
+    "99_Meta/Templates/Resource.md": "cdf074aa5d72f04b17941b9b025c673cabb4485c27d5ed899e179bf348eab440",
+    "99_Meta/Templates/SOP.md": "4854e2f04ac73d464df82bc4c356aefe2bcebd3974a84ad28bd0fe954047dab2",
+    "99_Meta/Templates/Task.md": "8b6b7ff0d295e3524027d99e4a1fe3ebb8b4df85ddbc9df045c38bc3c21efcd1",
+    "99_Meta/Templates/Vehicle.md": "fbaf66e6e3b536850b064939404e755cca89110b58bd87972cf97cf85cc16e86",
+    "99_Meta/Templates/Vendor.md": "394d19882caf9a8e87d77bb50832a7035371d50e4a570957b883985d8c4220ae",
+    "99_Meta/Templates/Weekly-Review.md": "ef534a415a32df3d33f961755fbe9ffadaf44c79dc1c87dac7fcc30d65623c75",
+    "99_Meta/bootstrap-progress.md": "d19f2197ebcaa38872e71e3e69e1483d3d5bbc0d7c4a3d04ab2d5675337cf94d",
+    "99_Meta/capture-buffer.md": "06cec29e24cd9e4ecdaa0fa6256415803cea140dcc6ce8e7d16221dd7e91f9dc",
+    "99_Meta/capture-progress.md": "69ae9b885ab487eb4ad577ce6d3cff09372af18c6864021af259a7d8d3a49dda",
+    "99_Meta/filing-log.md": "22cd33f1401baffee222f5f1fb8446ef84873b22bac8861abccdbb0a6391e380",
+    "99_Meta/maintenance-state.md": "5c9ca7d57e64455be1f6acf23da73acd6c9429c713d381fbc6b871ba307d6117",
+    "99_Meta/memory.md": "e110f55d1b8ccd20e325baa62db11533663e21e63ef4aadbe0b525cbc255addc",
+    "99_Meta/profile.md": "5f0d3a75a6ba3fa711f5a9fd6462d73a7d30ca8e7d7f5b16b74f65f6d45cc85d",
+    "99_Meta/structure-doctrine.md": "c38929b7252ce8323338138c31e74710246a76d6a54bdf504df0921a984432da",
+    "99_Meta/tagging-vocabulary.md": "77582706e8ac6829c792e3da621e6386f33274dc9b455825822bf29617e64f9d",
+    "CLAUDE.md": "c5b1f7d07b4040c612490f1ff2de08330537aeda28cf1111d58ece0a35e98ad7"
+  },
+  "path_rule": "replace placeholders in every directory and file path below; 99_Meta/Templates/ paths carry none",
+  "placeholders": [
+    "{{YOUR_NAME}}",
+    "{{BUSINESS}}",
+    "{{BUSINESS_NAME}}",
+    "{{BUSINESS_TAG}}",
+    "{{SLUG}}",
+    "{{DATE}}",
+    "{{VAULT_PATH}}"
+  ],
+  "placeholders_in_paths": [
+    "{{BUSINESS}}"
+  ],
+  "source": {
+    "commit": "07c0d3289758ad737a247278010f3a86e8798a1f",
+    "repo_payload": "my-second-brain",
+    "tag": "v5.5.1"
+  },
+  "unsourced_doors": []
+}
