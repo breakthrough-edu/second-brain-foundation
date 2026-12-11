@@ -89,6 +89,13 @@ Speak this, in the owner's language, with the values filled in. `N` and `M` are 
 > Open Obsidian now and look at this vault.
 > That is everything this skill does. I stop here.
 
+In Chinese, keep the same shape and ⛔ no word that points past now (以后, 之后, 下次, 有空, 回家):
+
+> 地基打好了。你的第二大脑在 `<vault path>`: N 个资料夹, M 个档案, 每个资料夹都列在 `02_Command-Base/Home.md` 里。规矩是你的, 写在 `99_Meta/structure-doctrine.md`。
+> 你刚才说的, 已经写进 `04_<Business>-Business-Wing/Business-Profile.md`。你在这个资料夹里开的每一个 Claude session, 开口前都会先读它。
+> 现在打开 Obsidian, 看一眼这个 vault。
+> 这个 skill 会做的就是这些。我停在这里。
+
 If Obsidian is not on the machine, the third line becomes: "The vault is at `<vault path>`. Obsidian is at `https://obsidian.md/download`; open the vault there and look."
 
 ## After the stop
